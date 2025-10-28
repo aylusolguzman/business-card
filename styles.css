@@ -1,0 +1,29 @@
+body {
+    margin: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 8px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background-image: linear-gradient(to top, #f6d5f7, #fbe9d7);
+    color: #242124;
+    border: 2px ridge #FFB7C5;
+    border-radius: 8px;
+    box-shadow: 10px 10px 5px pink;
+}
+
+.footer {
+    font-size: x-small;
+}
+
+
